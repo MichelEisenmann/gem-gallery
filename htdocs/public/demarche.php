@@ -44,57 +44,92 @@
     <!-- Page Content -->
     <div class="w3-container w3-padding-32 w3-animate-opacity gem-animate gem-fixed-width">
 
-      <!-- photo -->
-      <div class="w3-content w3-container">
-      </div>
-      
-      <!-- text -->
-      <div class="w3-content w3-container gem-justify">
+		<!-- photo -->
+		<div class="w3-content w3-container">
+		</div>
 
-	           <?= Translator::t('DemarchePrologue'); ?>
-      </div>
+        <h1><?= Translator::t('DemarcheTitle'); ?></h1>
+		
+		<p> </p>
+		<!-- text -->
+		<div class="w3-content w3-container gem-justify">
 
-      <div class="w3-content w3-container gem-justify">
-        <img class="artiste to-be-signed img-left"
-             src="../public/images/Acrylique/20260615_Mimosa_AC27x19_small.jpg"
-             alt="Mimosa"
-             onclick="document.getElementById('ModalMimosa').style.display='block'"
-             />
+			<b><?= Translator::t('DemarchePrologue'); ?></b><p></p>
+			<?= Translator::t('DemarcheTexte'); ?>	
+			<?= Translator::t('DemarcheTexte2'); ?>	
+		</div>
+			
+		<p></p>  	  
+	  
+		<div class="w3-content w3-container w3-center">
+			<img class="artiste to-be-signed"
+				src="../public/images/Huile/20230809_IlotMangrove_HU40x80_small.jpg"
+				alt="Ilot Mangrove"
+				style="width:100%"
+				onclick="document.getElementById('ModalIlotMangrove').style.display='block'"
+			/>
+			<div class="w3-content w3-container">
+				<p class="w3-right-align">
+				<b><i>Ilot Mangrove</i>, 2023</b>
+				<?= Translator::t('TechniqueIlotMangrove'); ?>
+                40x80 cm				
+				</p>
+			</div>
 
-               <!-- the part that is displayed when one clicks on the above image -->
-               <div id="ModalMimosa" class="w3-modal" onclick="this.style.display='none'">
-                 <span class="w3-button w3-hover-red w3-xlarge w3-display-topright">&times;</span>
-                 <div class="w3-modal-content w3-animate-zoom">
-	               <img class="artiste to-be-signed"
-                            src="../public/images/Acrylique//20260615_Mimosa_AC27x19.jpg"
-                            alt="Mimosa" width="100%"/>
-                 </div>
-               </div>
+			<!-- the part that is displayed when one clicks on the above image -->
+			<div id="ModalIlotMangrove" class="w3-modal" onclick="this.style.display='none'">
+				<span class="w3-button w3-hover-red w3-xlarge w3-display-topright">&times;</span>
+				<div class="w3-modal-content w3-animate-zoom">
+					<img class="artiste to-be-signed"
+							src="../public/images/Huile/20230809_IlotMangrove_HU40x80_small.jpg"
+							alt="Ilot Mangrove" width="100%"/>
+				</div>
+			</div>
+		</div>
 
-        <?= Translator::t('DemarcheTexte'); ?>	  
+		<p></p>  
 
-	          <img class="artiste to-be-signed img-right"
-                       src="../public/images/Acrylique/20260125_PurpleSeagull_AC73x50_small.jpg"
-                       alt="Purple seagull"
-                       onclick="document.getElementById('ModalSeagull').style.display='block'"
-                       />
+		<div class="w3-content w3-container gem-justify">
+			<?= Translator::t('DemarcheTexte3'); ?>	        
+		</div>
 
-               <!-- the part that is displayed when one clicks on the above image -->
-               <div id="ModalSeagull" class="w3-modal" onclick="this.style.display='none'">
-                 <span class="w3-button w3-hover-red w3-xlarge w3-display-topright">&times;</span>
-                 <div class="w3-modal-content w3-animate-zoom">
-	               <img class="artiste to-be-signed"
-                            src="../public/images/Acrylique/20260125_PurpleSeagull_AC73x50.jpg"
-                            alt="Purple seagull" width="100%"/>
-                 </div>
-               </div>
-        <?= Translator::t('DemarcheTexte2'); ?>	  
-        <?= Translator::t('DemarcheTexte3'); ?>	  
-      </div>
+		<p></p> 	
+		<div class="w3-content w3-container w3-center">
+			<img class="artiste to-be-signed "
+				src="../public/images/Acrylique/20260209_YellowSunset_AC40x80_small.jpg"
+				alt="Yellow Sunset"
+				style="width:100%"
+				onclick="document.getElementById('ModalYellowSunset').style.display='block'"
+			/>
+			<div class="w3-content w3-container">
+				<p class="w3-right-align">
+					<b><i>Yellow Sunset</i>, 2026</b><br>
+					<?= Translator::t('TechniqueYellowSunset'); ?>
+					</br>	
+					40x80 cm
+				</p>
+			</div>
 
-      
-      <!-- Footer -->
-      <?php include("../public/copyright.php"); ?>
+			<!-- the part that is displayed when one clicks on the above image -->
+			<div id="ModalYellowSunset" class="w3-modal" onclick="this.style.display='none'">
+				<span class="w3-button w3-hover-red w3-xlarge w3-display-topright">&times;</span>
+				<div class="w3-modal-content w3-animate-zoom">
+					<img class="artiste to-be-signed"
+						src="../public/images/Acrylique/20260209_YellowSunset_AC40x80.jpg"
+						alt="Yellow Sunset" width="100%"/>
+				</div>
+			</div>
+		</div>
+ 
+		<p></p>  
+
+		<div class="w3-content w3-container gem-justify">
+			<?= Translator::t('DemarcheTechnique'); ?>		
+		</div>
+
+
+		<!-- Footer -->
+		<?php include("../public/copyright.php"); ?>
       
     </div>
     

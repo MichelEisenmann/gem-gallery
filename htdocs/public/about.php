@@ -34,7 +34,10 @@
     <!-- Page Content -->
     <div class="w3-container w3-padding-32 w3-animate-opacity gem-animate gem-fixed-width">
 
-      <!-- photo -->
+      <h1><?= Translator::t('BioTitle'); ?></h1>
+     
+<p> </p>	 
+	  <!-- photo -->
       <div class="w3-content w3-container">
 	<a href="<?= Translator::url('/index.php') ?>">
 	  <img class="artiste to-be-signed" src="../public/images/web/gisele.jpg" alt="Artist's photo" /></a>
@@ -42,7 +45,7 @@
       
       <!-- text -->
       <div class="w3-content w3-container gem-justify">
-	<?= Translator::t('Introduction'); ?>
+	<?= Translator::t('BioIntroduction'); ?>
 	<?= Translator::t('Winner'); ?>	  
       </div>
       
